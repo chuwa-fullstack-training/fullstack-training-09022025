@@ -28,7 +28,7 @@ const persons: Person[] = [
 // fix the error showing in the following code:
 function logPerson(person: Person) {
   let additionalInformation: string;
-  if ("role" in person) {
+  if (person.role) {
     additionalInformation = person.role;
   } else {
     additionalInformation = person.occupation;
